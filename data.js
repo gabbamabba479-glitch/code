@@ -5,10 +5,10 @@ const SITE = {
   x: 'https://x.com/Crowd_Coded', // the studio's X account
   post: '',       // the pinned "reply with an idea" post, as a link. The idea box then replies to it directly
   roblox: '',     // the game's page on Roblox
-  ca: '',         // contract address, once launched
+  ca: 'J9X5cufgseBxWvf7azNF6nPxiJNggeWtTvcywjY7pump', // contract address
   devWallet: '',  // the dev's public wallet address
   devBuy: '',     // what the dev bought at launch, e.g. '1.8% of supply'
-  pump: '',       // the coin's pump.fun page
+  pump: 'https://pump.fun/coin/J9X5cufgseBxWvf7azNF6nPxiJNggeWtTvcywjY7pump', // the coin's pump.fun page
   coinX: '',      // optional: the coin's own X account
   tg: '',         // optional: Telegram link
 };

@@ -11,7 +11,7 @@ document.querySelectorAll('[data-link]').forEach(a => {
   else if ('optional' in a.dataset) a.remove();
 });
 const copy = async text => { try { await navigator.clipboard.writeText(text); return true; } catch { return false; } };
-for (const [key, blank] of [['ca', 'Not launched yet'], ['devWallet', 'Posted here at launch'], ['devBuy', 'Posted here at launch']]) {
+for (const [key, blank] of [['ca', 'Not launched yet'], ['devWallet', 'Not posted yet'], ['devBuy', 'Not posted yet']]) {
   $(`f-${key}`).textContent = SITE[key] || blank;
   const b = $(`c-${key}`);
   if (!b) continue;
